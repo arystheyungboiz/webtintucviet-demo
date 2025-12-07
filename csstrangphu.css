@@ -1,0 +1,124 @@
+#tinhot1{
+	color: #ff0000;
+	font-size: 35px;
+	text-align: center;
+	font-weight: bold;
+}
+#tinhot2{
+	color: #000;
+	font-size: 20px;
+	text-align: center;
+	font-weight: bold;
+}
+#tinhot3{
+	color: #0045a08c;
+	font-size: 20px;
+	font-weight: bold;
+}
+#divchantrang{
+	color: #000;
+	font-size: 30px;
+	font-weight: bold;
+	background-color: #dfdfdf;
+	width: 90%;
+	height: 40px;
+	text-align: center;
+}
+#newsActions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  width: 95%;
+}
+
+#btnComment {
+  background: #1a73e8;
+  color: white;
+  padding: 7px 18px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#btnComment:hover {
+  background: #0c5fd7;
+}
+
+#shareIcons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#shareIcons i,
+#icon {
+  background: #f2f2f2;
+  padding: 7px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+}
+
+#icon {
+  border-radius: 15px;
+  padding: 6px 12px;
+}
+
+#related {
+  width: 95%;
+  margin: 10px auto;
+  font-size: 14px;
+}
+
+#related a {
+  background: #eee;
+  padding: 5px 10px;
+  border-radius: 12px;
+  margin-left: 5px;
+  color: #333;
+}
+
+#related a:hover {
+  background: #ccc;
+}
+
+#commentTitle {
+  width: 95%;
+  text-align: left;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 15px auto 8px;
+}
+
+#commentBox {
+  width: 95%;
+  height: 120px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #f3f7ff;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+#commentBox:focus {
+  border-color: #1a73e8;
+}
+#sendComment {
+  margin-top: 8px;
+  padding: 7px 15px;
+  background: green;
+  color: trắng;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+#newsActions, #related, #commentTitle, #commentBox {
+  margin-left: auto;
+  margin-right: auto;
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="icon" type="image/png" href="icon/tintucviet.png">	
+	<font face="arial" />
+	<style type="text/css" >
+		a {
+		text-decoration:none;
+		}
+	</style>
+	<link rel="stylesheet" type="text/css" href="cssweb.css" />
+	<title>Tin tức Việt mới nhất, tin nhanh Việt Nam và thế giới</title>
+</head>
+</div>
+<body>
+	<center>
+		<table id="table1">
+			<tr>
+				<td><img src="icon/tintucviet.png" id="storeicon"/></td>
+				<td style="font-weight: bolder;">Tin Tức Việt</td>
+				<td>
+					<a href="https://www.facebook.com/tintucviet.net/">
+						<img src="icon/Ad.png" id="storeicon" />Liên hệ
+					</a>
+				</td>
+				<td>
+					<a href="index.html">
+						<img src="icon/tintuc.png" id="logo" />
+					</a>
+				</td>
+				<td>
+					<a href="https://www.facebook.com/tintucviet.net/">Mới nhất</a> |
+
+					<div class="dropdown" style="display:inline;">
+					<span class="dropbtn" onclick="toggleRegion()">Tin theo khu vực</span>
+
+					<div id="regionMenu" class="dropdown-content">
+						<div class="region-title">Việt Nam</div>
+						<a href="#" onclick="filterRegion('vietnam')">Hà Nội</a>
+						<a href="#" onclick="filterRegion('vietnam')">TP Hồ Chí Minh</a>
+						<hr>
+						<div class="region-title">Quốc tế</div>
+						<a href="#" onclick="filterRegion('world')">Thế giới</a>
+					</div>
+					</div>
+					| <span id="today"></span>
+				</td>	
+				<td>
+					<a href="#"><img src="icon/timkiem.webp" id="icontimkiem" /></a>					
+					<input type="text" id="button1" placeholder="Nhập từ khóa" onkeyup="filterNews()">
+					<button onclick="filterNews()">Tìm kiếm</button>
+				</td>
+				<td>
+					<img src="icon/dangnhap.png" id="icondangnhap"/>
+					<a href="#" onclick="openLogin()">Đăng nhập</a>
+				</td>
+			</tr>
+		</table>		
+		<table id="table2">
+			<tr>
+				<td> <a href="index.html"><img src="icon/trangchu.png" id="icontrangchu" /></a></td>
+				<td> <a href="#" id="tdtable">CHÍNH TRỊ</a></td>
+				<td> <a href="#" id="tdtable">GIẢI TRÍ</a></td>
+				<td> <a href="#" id="tdtable">THỂ THAO</a></td>
+				<td> <a href="#" id="tdtable">GIÁO DỤC</a></td>
+				<td> <a href="#" id="tdtable">ĐỜI SỐNG</a></td>
+				<td> <a href="#" id="tdtable">DU LỊCH</a></td>
+				<td> <a href="#" id="tdtable">THẾ GIỚI</a></td>
+				<td> <a href="#" id="tdtable">VĂN HÓA</a></td>
+				<td> <a href="#" id="tdtable">GIỚI TRẺ</a></td>
+				<td> <a href="#" id="tdtable">SỨC KHỎE</a></td>
+				<td> <a href="#"><img src="icon/timkiem.webp" id="icontimkiem" /></a></td>
+			</tr>
+		</table>
+		<table id="table3">
+			<tr>
+				<td  id="anhtin" rowspan="3">
+					<video src="anhtin/1.mp4" autoplay="1" controls="controls" id="anhtin1" class="news-item" data-category="doisong"></video>
+					<a href="trangphu.html" id="lequyen" class="news-item" data-category="doisong"> Khối tài sản khủng và biệt thự hàng chục tỉ đồng ở Việt Nam và Mỹ của Lệ Quyên</a>
+				</td>
+				<td colspan="2" id="anhtin201">
+					<a href="trangphu1.html" class="news-item" data-category="thethao">
+						<img src="anhtin/hinhworldcup.jpg" id="anhtin2" /> Bốc thăm World Cup 2026: Pháp vào 'bảng tử thần', Argentina và Brazil dễ thở
+					</a>
+				</td>
+			</tr>
+			<tr>
+				<td id="texttin1"><a href="trangphu3.html" id="texttin0" class="news-item" data-category="giaitri"> Tiếp viên hàng không Philippines thi Hoa hậu Chuyển giới Quốc tế</a></td>
+				<td class="news-item" data-category="giaitri"><img src="anhtin/3.jpg" /></td>
+			</tr>
+			<tr>
+				<td id="texttin1"><a href="trangphu2.html" id="texttin0" class="news-item" data-category="gioitre">Cặp song sinh của Jennifer Lopez </td>
+				<td class="news-item" data-category="gioitre"><img src="anhtin/4.jpg" ></td>
+			</tr>
+		</table>		
+		<table class="table4">
+		<tr>
+			<td class="tdtb4 news-item" data-category="giaitri">
+				<img src="anhtin/5.jpg" class="imgtb4" />
+				<p><a href="#" class="fonttb4">6 câu chuyện tình yêu của Sharapova</a></p>
+			</td>
+
+			<td class="tdtb4 news-item" data-category="doisong">
+				<img src="anhtin/6.jpg" class="imgtb4" />
+				<p><a href="#" class="fonttb4">Công nhân Hồ Bắc bị mọi người kỳ thị</a></p>
+			</td>
+
+			<td class="tdtb4 news-item" data-category="giaitri">
+				<img src="anhtin/7.jpg" class="imgtb4" />
+				<p><a href="#" class="fonttb4">Tĩnh cũ Hyun Bin 'Hạ cánh nơi anh'</a></p>
+			</td>
+
+			<td class="tdtb4 news-item" data-category="doisong">
+				<img src="anhtin/8.jpg" class="imgtb4" />
+				<p><a href="#" class="fonttb4">Phối phụ kiện mùa hè như sao Việt</a></p>
+			</td>
+
+			<td class="tdtb4 news-item" data-category="thegioi">
+				<img src="anhtin/9.jpg" class="imgtb4" />
+				<p><a href="#" class="fonttb4">Meghan thấy 'bị bắt nạt và đối xử bất công'</a></p>
+			</td>
+		</tr>
+		</table>
+		<table class="table4">
+			<tr>
+				<td><img src="anhtin/11.jpg" /></td>
+				<td class="tdtb41">
+					<a href="#" class="fontchinh">Vì sao cô gái về từ Daegu qua mặt được cơ quan kiểm dịch?</a>
+					<p>Thế Giới  //  13h</p>
+					<p>Cô gái có 2 quốc tịch Việt Nam và Hàn Quốc nhưng giấu quốc tịch Hàn Quốc, chỉ đưa giấy tờ có quốc tịch Việt Nam nên đơn vị kiểm dịch thiếu thông tin.</p>
+				</td>
+				<td rowspan="4">
+					<img src="anhtin/10.jpg" id="img10" />
+				</td>
+			</tr>
+			<tr>
+				<td><img src="anhtin/12.jpg" /></td>
+				<td class="tdtb41">
+					<a href="#" class="fontchinh">Kim Tae Hee đóng vai đôi mươi</a>
+					<p>Giải trí  //  9h</p>
+					<p>Trong phim 'Hi Bye, Mama', ngọc nữ Hàn Quốc Kim Tae Hee thể hiện nhân vật người mẹ ma từ khi 24 tuổi tới lúc 32 tuổi, khoe vẻ trẻ trung và diễn xuất tốt. </p>
+				</td>
+			</tr>
+			<tr>
+				<td><img src="anhtin/13.jpg" /></td>
+				<td class="tdtb41">
+					<a href="#" class="fontchinh">Becks vẫn giữ kỷ vật tình yêu sau 23 năm</a>
+					<p>Giới Trẻ  //  16h</p>
+					<p>Cựu thủ quân tuyển Anh David Beckham cho biết anh vẫn giữ tấm vé tàu mà Vic viết số điện thoại của cô sau lần gặp ở Manchester năm 1997.</p>
+				</td>
+			</tr>
+			<tr>
+				<td><img src="anhtin/14.jpg" /></td>
+				<td class="tdtb41">
+					<a href="#" class="fontchinh">Ngọc Trinh vẩy rau như múa võ </a>
+					<p>Giải Trí  //  47’</p>
+					<p>'Nữ hoàng nội y' Ngọc Trinh múa quay cuồng với hai rổ rau trên tay nhưng không làm rơi cọng nào.</p>
+				</td>
+			</tr>
+		</table>
+		<table>
+			<tr>
+				<td id="menucuoi1">
+					<p class="menucuoi">Hậu trường</p>
+					<a href="#"><p>Kim Min Hee đeo nhẫn đôi với đạo diễn ...</p></a>
+					<a href="#"><p>Johnny Depp lộ tin nhắn dọa dìm chết ...</p></a>
+					<a href="#"><p>Tình cũ tỷ phú Hong Kong đổi tên ...</td></p></a>
+				<td id="menucuoi1">
+					<p class="menucuoi">Thời trang</p>
+					<a href="#"><p>Hà Anh chọn đồ tôn vòng eo</p></a>
+					<a href="#"><p>Kaia Gerber khoe vòng một ở show Saint ...</p></a>
+					<a href="#"><p>Những kiểu váy trắng mùa hè</p></a>
+				</td>
+				<td id="menucuoi1">
+					<p class="menucuoi">Làm đẹp</p>
+					<a href="#"><p>5 loại thực phẩm giúp da khỏe đẹp ...</p></a>
+					<a href="#"><p>Bài tập tăng size vòng ba</p></a>
+					<a href="#"><p>Nhan sắc phi giới tính của đầu bếp ...</p></a>
+				</td>
+			</tr>
+			<tr>
+				<td id="menucuoi1">
+					<p class="menucuoi">Ăn chơi</p>
+					<a href="#"><p>Ngọc Trinh mua tô bánh canh 65.000 ship ...</p></a>
+					<a href="#"><p>Nước dừa tắc</p></a>
+					<a href="#"><p>Cách làm mới bánh mì để lâu</p></a>
+				</td>
+				<td id="menucuoi1">
+					<p class="menucuoi">Gia đình</p>
+					<a href="#"><p>Mẹ Hà Nội chi 4,5 triệu đồng mỗi tháng ...</p></a>
+					<a href="#"><p>5 giải pháp giúp nhà thông thoáng mùa ...</p></a>
+					<a href="#"><p>Đám cưới rustic tông hồng của cặp Hong ...</p></a>
+				</td>
+				<td id="menucuoi1">
+					<p class="menucuoi">Thể thao</p>
+					<a href="#"><p>Sharapova giải nghệ</p></a>
+					<a href="#"><p>Văn Lâm mất suất bắt chính ở Muangthong ...</p></a>
+					<a href="#"><p>Serena: 'Vừa chơi tennis vừa làm mẹ ...</p></a>
+				</td>
+			</tr>
+			<tr>
+				<td id="menucuoi1">
+					<p class="menucuoi">Thời cuộc</p>
+					<a href="#"><p>Di tích Hoa Thương Hội Quán đổ nát ...</p></a>
+					<a href="#"><p>Harry không muốn giới thiệu là 'hoàng ...</p></a>
+					<a href="#"><p>Quan chức Hàn Quốc phụ trách chống ...</p></a>
+				</td>
+				<td id="menucuoi1">
+					<p class="menucuoi">Thương trường</p>
+					<a href="#"><p>Nhà bán lẻ Hàn Quốc đóng cửa vì khách ...</p></a>
+					<a href="#"><p>Samsung đóng cửa nhà máy vì nhân viên ...</p></a>
+					<a href="#"><p>Pizza làm từ thanh long ruột đỏ</p></a>
+				</td>
+			</tr>
+		</table>
+		<table id="chantrang">
+			<tr>
+				<td id="chantrang1">
+					<img src="icon/hotline.png" id="storeicon" /> Hotline: 0584.678.077 - 033.5514.878
+				</td>
+				<td id="chantrang1">
+					<a href="https://www.facebook.com/tintucviet.net/">
+						<img src="icon/fb.png" id="storeicon" /> Facebook: TinTucViet
+					</a>
+				</td>
+			</tr>
+		</table>
+		<table>
+			<tr>
+				<td>
+					<img src="icon/tintuc.png" id="logochan" />
+				</td>
+				<td>
+					<p>Tin Tức Việt ©2020-2025</p>
+					<p>Tổng biên tập: La Vỹ Hào</p>
+					<p>Địa chỉ: 1 Tôn Thất Tùng, Ho Chi Minh City, Vietnam</p>
+					<p>Liên hệ: tintucviet@gmail.com  |  Điện thoại: 0584678077</p>
+				</td>
+			</tr>
+		</table>
+		<div id="loginPopup" class="popup">
+		<div class="popup-box">
+			<span class="close" onclick="closeLogin()">×</span>
+			<img src="icon/dangnhap.png" id="icondangnhap"/>			
+			<h3>ĐĂNG NHẬP</h3>
+
+			<input type="text" placeholder="Tên đăng nhập">
+			<input type="password" placeholder="Mật khẩu">
+
+			<button class="login-btn">Đăng nhập</button>
+
+			<div class="popup-links">
+			<a href="#">Quên mật khẩu?</a>
+			<a href="#">Đăng ký tài khoản</a>
+			</div>
+		</div>
+		</div>
+		<script src="dangnhap.js"></script>
+		<script src="ngaythang.js"></script>
+		<script src="loc.js"></script>
+		<script src="timkiem.js"></script>
+		<script src="timkhuvuc.js"></script>						
+	</center>
+</body>
+</html>
